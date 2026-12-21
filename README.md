@@ -3,7 +3,7 @@
 Working in C++, Rust, and Python across LLM serving runtimes, distributed training, quantization, tiered KV/NVMe storage, and physics/embodied simulation.
 
 - **Featured projects**:
-  - [ApacheWang/greenlie](https://github.com/ApacheWang/greenlie) ([Live Demo](https://apachewang.github.io/greenlie/)) — zero-dependency diff-scoped shadow-sandbox mutation verifier, `<1s` static test-slop auditor & closed-loop Agent Skill for Claude Code, Codex, Cursor & Antigravity.
+  - [ApacheWang/greenlie](https://github.com/ApacheWang/greenlie) ([PyPI](https://pypi.org/project/greenlie/) · [Live Demo](https://apachewang.github.io/greenlie/)) — zero-dependency diff-scoped shadow-sandbox mutation verifier, `<1s` static test-slop auditor & closed-loop Agent Skill for Claude Code, Codex, Cursor & Antigravity.
   - [ApacheWang/trainguard](https://github.com/ApacheWang/trainguard) — zero-dependency-core pre-flight invariant verifier (`pytest` grad-accum/resume/RLVR/BF16 proofs), 12-rule calibrated static scanner (SARIF), streaming `.safetensors`/`.pt` checkpoint inspector, and lightweight training watchdog.
   - [ApacheWang/inferdiff](https://github.com/ApacheWang/inferdiff) ([PyPI](https://pypi.org/project/inferdiff/) · [Live Demo](https://apachewang.github.io/inferdiff/)) — zero-dependency Python 3.10+ CLI & proxy for streaming LLM wire checks (`uvx inferdiff doctor`), chunk-jitter-tolerant frame diffs (`inferdiff diff`), live failover auditing (`inferdiff proxy`), and `<80 KiB` offline HTML frame waterfalls.
 - **Open-source track record**: [145+ upstream PRs merged across 30+ repositories](https://github.com/pulls?q=is%3Apr+author%3AApacheWang+is%3Amerged+-user%3AApacheWang)
